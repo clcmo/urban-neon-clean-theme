@@ -42,12 +42,12 @@
     "validate:themes": "node scripts/validate-themes.mjs"
   },
   "devDependencies": {
-    "@fortawesome/fontawesome-svg-core": "^6.7.2",
-    "@fortawesome/free-solid-svg-icons": "^6.7.2",
+    "@fortawesome/fontawesome-svg-core": "^7.3.1",
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@resvg/resvg-js": "^2.6.2",
     "@vscode/vsce": "^4.1.1",
-    "marked": "^18.2.1",
-    "typescript": "^5.7.0"
+    "marked": "^18.3.0",
+    "typescript": "^7.0.2"
   },
   "bugs": {
     "url": "https://github.com/clcmo/urban-neon-clean-theme/issues"
